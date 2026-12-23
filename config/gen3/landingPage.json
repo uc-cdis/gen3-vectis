@@ -15,7 +15,8 @@
       "splitarea": {
         "left": [
           {
-            "text": "<strong>Vectis</strong> is a security-first SaaS platform for teams that need to <strong>discover, govern, and operationalize data</strong> with confidence, from curated dictionaries to governed workspaces."
+            "type": "markdown",
+            "text": "**Vectis** is a security-first SaaS platform for teams that need to **discover, govern, and operationalize data** with confidence, from curated dictionaries to governed workspaces."
           },
           {
             "link": {
